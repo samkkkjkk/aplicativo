@@ -1,14 +1,142 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicativo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: F0F4F7 ;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 10px;
+    }
+
+    .header-r {
+      height: 37px;
+    }
+
+    .header-lua  {
+      height: auto;
+    }
+
+    .header-menu {
+      height: 37px;
+      display: flex;
+    }
+
+    .titulo {
+      margin: 0px;
+      padding: 10px 15px;
+      color: #009846; /* verde igual da imagem */
+      font-size: 1.5 em;
+      font-weight: bold;
+    }
+
+    .subtexto {
+      margin: 0 15px;
+      color: #555;
+      font-size: 1.0 em;
+    }
+
+    .btn-login {
+      display: inline-block;
+      margin: 50px;
+      margin-top: -80px;
+      padding: 10px 25px;
+      background: #00c853;
+      color: white;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: bold;
+      width: 75px;
+      text-align: center;
+    }
+
+    .relogio {
+      max-width: 200px;
+      display: block;
+      margin: 50px auto;
+      margin-top: 0;
+      margin-left: 20;
+    }
+
+    .t2 {
+      margin: 0px;
+      padding: 10px 15px;
+      color: #009846;
+      font-size: 1.5em;
+      font-weight:normal;
+    }
+
+    .imgs{
+      display: flex;
+      text-align: center;
+      justify-content: space-between;
+      font-size: 24px;
+    }
+
+    .texts {
+      display: flex;
+      text-align: center;
+      justify-content: space-between;
+    }
+
+
+  </style>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+  <!-- Logo + ícone -->
+  <header>
+    <div class="r">
+      <img src="./app/img/logo_tcc 2.png" alt="Logo principal">
+    </div>   
+
+    <div class="lua">
+      <img src="./app/img/lua.png" alt="lua">
+    </div>
+
+    <div class="menu">
+      <img src="./app/img/menu.png" alt="menu">
+    </div>
+
+  </header>
+
+  <!-- Título -->
+  <h1 class="titulo">RELÓGIOS PARA  <br> CRIANÇAS</h1>
+  <p class="subtexto">
+    Pensado para crianças, <br>
+    ele transforma necessidades <br>
+    simples em sinais claros <br>
+    com autonomia, <br>
+    carinho e inclusão.
+  </p>
+
+  <!-- Imagem do relógio -->
+    <img src="./app/img/relogio-home.png" alt="Relógio OmniKids" class="relogio">
+  <!-- Botão -->
+  <a href="#" class="btn-login">LOGIN</a>
+   <p class="t2">
+    POR QUE RELÓGIOS PARA CRIANÇAS
+  </p>
+  <div class="imgs">
+    <img src="./app/img/com.png" alt="comunicação">
+    <img src="./app/img/seg.png" alt="segurança">
+    <img src="./app/img/saude.png" alt="saude">
+    </div>
+
+    <div class="texts">
+      <p>Facilita a linguagem <br> e mensagens.</p>
+      <p>Garante a segurança do <br> seu filho.</p>
+      <p>Monitora atividade,  <br>saúde e mais.</p>
+    </div>
+
+
 </body>
 </html>
